@@ -1,7 +1,1 @@
-**Feeds**
-
-|  column_name  | data type     | details                |
-| id            | integer       | not null, primary key  |
-| feed_name     | string        | not null, unique       |
-| layout        | string        | not null, unique       |
-| sort          | string        | not null, unique       |
+https://docs.google.com/spreadsheets/d/13Wn25GWOURlY1dJrGKvxUEzXeYTbRwydZXz2ZttqXEk/edit#gid=1204219607
