@@ -1,0 +1,19 @@
+* /
+  * Splash
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /dashboard
+  * FeedIndex
+    * FeedIndexItem
+* /users/:userId
+  * ProfileComponent
+  * FeedIndex
+    * FeedIndexItem
+* /feed/new
+  * FeedForm
+* /feeds/:feedId
+  * FeedShow
+* /feeds/:feedId/edit
+  * FeedForm
