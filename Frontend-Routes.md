@@ -17,3 +17,17 @@
   * FeedShow
 * /feeds/:feedId/edit
   * FeedForm
+* /source/new
+  * SourceForm
+* /sources/:sourceId
+  * SourceShow
+* /source/:sourceId/edit
+  * SourceForm
+* /article/new
+  * ArticleForm
+* /article/:articleId/edit
+  * ArticleForm
+* /sources/:sourceId/article/:articleId
+  * ArticleShow
+* /feeds/:feedId/article/:articleId
+  * ArticleShow
