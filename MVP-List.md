@@ -1,9 +1,9 @@
 MVP Checklist/Timeline:
-1. Finish Planning (1-2 days, 10/15)
-2. New account creation, login, and guest/demo login (1-2 days, 10/16)
+1. Finish Planning (1-2 days, 10/23)
+2. New account creation, login, and guest/demo login (1-2 days, TBA) - waiting until end
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
-  * Users can't use certain features without logging in (creating chirps & likes)
+  * Users can't use certain features without logging in (reading article)
 3. Hosting on Heroku (1-2 days, 10/17), work on Reddit Clone too
 4. Feeds (2-4 days, 10/20)
 - Logged in users can create feeds
