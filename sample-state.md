@@ -36,18 +36,18 @@
         1: {
            id: 1, 
            name: "Vitalik Buterin",
-           type: "person", #group
-           publisher: "Bitcoin Magazine",
+           group: true,
            public: true,
-           website_link: "ethereum.com"
+           url: "ethereum.com",
+           feed_id: 1
         },
         2: {
            id: 2, 
            name: "All in Pod",
-           type: "group",
-           publisher: "Independent",
+           group: true,
            public: true,
-           website_link: "allinpodcast.com"
+           url: "allinpodcast.com",
+           feed_id: 2
         }
     },
     articles: {
