@@ -54,18 +54,16 @@
         1: {
            id: 1, 
            title: "Why Bitcoin is cool",
-           body: "good good nothing but good", 
+           text: "good good nothing but good", 
            source_id: 1,
-           feed_id: 1,
-           website_link: "ethereum.com/bitcoin"
+           url: "ethereum.com/bitcoin"
         },
         2: {
            id: 2, 
            title: "China vs USA",
-           body: "we're all fucked", 
+           text: "we're all fucked", 
            source_id: 2,
-           feed_id: 2,
-           website_link: "allinpodcast.com/CHIIINA"
+           url: "allinpodcast.com/CHIIINA"
         },
     }
   },
